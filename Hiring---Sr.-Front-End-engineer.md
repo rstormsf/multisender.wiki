@@ -5,7 +5,7 @@ experience with multiple Front End apps, has done work with React.js, Mobx.
 
 You will be working on many other Dapps that I have.  
 
-In order to apply, please send me your Dapp that has the following:
+In order to apply, please [send me](info@stormdapps.com) your Dapp that has the following:
 you have 2 options:
 1. Option #1: pick an issue from Issue's list on Multisender and send a PR   
 OR
